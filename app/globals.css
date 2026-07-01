@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --background: 38 100% 99%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 172 66% 23%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 160 20% 94%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --accent: 174 62% 92%;
+  --accent-foreground: 172 66% 18%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214 32% 90%;
+  --input: 214 32% 90%;
+  --ring: 172 66% 23%;
+  --radius: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(15, 118, 110, 0.05), transparent 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(248, 250, 252, 1));
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.2);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.noise-grid {
+  background-image: linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.prose-qrex {
+  color: hsl(var(--foreground));
+}
+
+.prose-qrex h1,
+.prose-qrex h2,
+.prose-qrex h3,
+.prose-qrex h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+}
+
+.prose-qrex h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.prose-qrex h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+.prose-qrex p,
+.prose-qrex li {
+  line-height: 1.8;
+}
+
+.prose-qrex a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.prose-qrex ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.prose-qrex ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+
+.prose-qrex blockquote {
+  border-left: 3px solid rgba(15, 118, 110, 0.3);
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background: rgba(20, 184, 166, 0.05);
+  border-radius: 1rem;
+}
